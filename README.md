@@ -27,10 +27,12 @@ My certificates and training records in Cisco networking, Red Hat Linux and cybe
 
 | Area | Skills |
 | --- | --- |
-| Programming | Java, Java Swing |
+| Programming | Java, Java Swing, object-oriented programming |
 | Networking | VLANs, IPv4 subnetting, OSPF, EtherChannel, HSRP, DHCP |
 | Network security | Port security, DHCP snooping, BPDU Guard, role-based access control |
+| Security coursework | Cryptography, digital forensics, steganography, CTF challenge analysis |
 | Operating systems | Linux, with Red Hat system administration training |
+| Software design | System analysis and design, UML class diagrams, Agile principles |
 | Tools | Cisco Packet Tracer, Git, GitHub |
 | Learning interest | Cloud computing |
 
